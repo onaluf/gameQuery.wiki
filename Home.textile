@@ -1,1 +1,9 @@
-Welcome to the gameQuery wiki!
+h1. gameQuery Development Wiki
+
+Welcome to the gameQuery wiki! This page is aimed at developers working on gameQuery as well as at people interested in the lastest development of the library. If you just want some info on how to use the lastest release of gameQuery you should rather read the "official website":http://gamequery.onaluf.org .
+
+h2. Willing to contribute ?
+
+In the last month javascript game engine have become a hot topic. As more and more new engine appears, gameQuery start to lag behind competition. I still believe that the basic technological choice as well as the API paradigm are good but in order to still be relevant in the javascript game space the project will need a good amount of work to be done. Sadly for the foreseeable future I won't have that much time to invest in the project. So the faith of the project is mainly in the hand of the willing developers that would participate in this fun adventure!
+
+So, what can you do to help ? You can head to the [[to-do-wish-list]] page and find a possible improvement that you find interesting and would like to contribute to. Or go to the list of [[game-in-development]] and find one where the author is looking for help.
