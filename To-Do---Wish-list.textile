@@ -35,6 +35,16 @@ h2. Per-pixel collision
 
 **User working on this:** 
 
+h2. Box2Djs integration
+
+**Description:** 
+
+http://github.com/jwagner/box2d2-js
+
+**Wiki page:** 
+
+**User working on this:** 
+
 h2. ...
 
 **Description:** 
