@@ -1,0 +1,44 @@
+This page will list all the features/ bug fix/ optimizations that gameQuery needs to be a competitive javascript game Engine. Feel free to add anything that you deem worthy here!  If you start working on one of these please: 
+# Create a wiki page to document you work
+# Link this page to this document
+# Clearly mark that you are working on it and give your gitHub username so that others willing to help know who to contact and that work doesn't get done twice.
+
+h2. Tilemap Editor
+
+**Description:** This is an editor that helps to assemble a tile map. It should generate a javascript template code that you could copy to your project with minimal adaptation. 
+
+**Wiki page:** [[TileMapEditor]]
+
+**User working on this:**  onaluf, 
+
+h2. 2D tiles sheet
+
+**Description:** 
+
+**Wiki page:** 
+
+**User working on this:** 
+
+h2. Disk collision
+
+**Description:** 
+
+**Wiki page:** 
+
+**User working on this:** 
+
+h2. Per-pixel collision
+
+**Description:** 
+
+**Wiki page:** 
+
+**User working on this:** 
+
+h2. ...
+
+**Description:** 
+
+**Wiki page:** 
+
+**User working on this:** 
