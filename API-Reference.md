@@ -227,23 +227,30 @@ This function sets the div to use as a loading bar. This div will see its width 
 ##loadCallback(callback)
 This function a callback to be called with the current loading progress (in percent) as argument.
 
-##addSound(sound, add) *__warning__* You need to include a sound wrapper for this function to work
+##addSound(sound, add)
+*__warning__* You need to include a sound wrapper for this function to work
 This function adds the sound to the current object. If a sound is already associated with this object it will be replaced unless the add argument is set to true. In this case both sounds will be associated with the object.
 
-##playSound() *__warning__* You need to include a sound wrapper for this function to work
+##playSound()
+*__warning__* You need to include a sound wrapper for this function to work
 This function plays the sound or sounds associated with the current object.
 
-##stopSound() *__warning__* You need to include a sound wrapper for this function to work
+##stopSound()
+*__warning__* You need to include a sound wrapper for this function to work
 This function stops the sound or sounds associated with the current object.
 
-##pauseSound() *__warning__* You need to include a sound wrapper for this function to work
+##pauseSound()
+*__warning__* You need to include a sound wrapper for this function to work
 This function pauses the sound or sounds associated with the current object.
 
-##muteSound(mute) *__warning__* You need to include a sound wrapper for this function to work
+##muteSound(mute)
+*__warning__* You need to include a sound wrapper for this function to work
 This function mutes the sound or sounds associated with the current object or mute all sounds if no object is selected. If you pass false to the function it unmutes instead of mutes.
 
-##rotate(angle) *__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
+##rotate(angle)
+*__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
 This function rotates the selected element(s) clock-wise. The argument is a degree. The usage of this function breaks the collision detection for now !
 
-##scale(ratio) *__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
+##scale(ratio)
+*__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
 This function change the scale of the selected element(s). The passed argument is a ratio: 1.0 = original size, 0.5 = half the original size, 2.0 = twice the original size. The usage of this funciton breaks the collision detection for now !
