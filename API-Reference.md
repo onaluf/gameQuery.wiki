@@ -6,7 +6,7 @@ These are the attributes an animation can have:
 * **numberOfFrame:** the total number of frame in the animation (for example for a 10x10 sprite with 15 frames your image will be 10x150 or 150x10)
 * **delta:** the width of height (depending on the type) of one frame
 * **rate:** the number of milliseconds between two frame
-* __type:__ the type of animation, it's a binary OR of the following value:
+* **type:** the type of animation, it's a binary OR of the following value:
     * **$.gameQuery.ANIMATION_VERTICAL** for vertical, the various frames are stacked verticaly
     * **$.gameQuery.ANIMATION_HORIZONTAL** for horizontal, the various frames are layed horizontaly
     * **$.gameQuery.ANIMATION_ONCE** if you don't want the animation to loop
@@ -27,6 +27,7 @@ var myAnimation = new $.gameQuery.Animations({ imageURL: "./myAnimation.png",
 ## playground(options)
 This function defines the div to be used to display the game. All the objects to be added to the DOM by gameQuery will be added to this element or on of its child. If more than one element results from the expression only the first will be used.
 Options may contain:
+
 * **height:** the height of the game area (320 by default)
 * **width:** the width of the game area (480 by default)
 * **refreshRate:** the refresh rate in milliseconds(30 by default)
@@ -53,6 +54,7 @@ This function registers a function to be called at a regular interval. The rate 
 This function adds a sprite to the current selected element. This element is expected to be the playground, a group or another sprite. Any sprite created this way will automatically animate itself. The sprite will stay hidden as long as the start() function hasn't been called.
 
 Options may include:
+
 * **animation:** an animation
 * **height:** the height of the sprite (32 by default)
 * **width:** the width of the sprite (32 by default)
