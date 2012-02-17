@@ -1,5 +1,5 @@
 You will find here a description of all the functions and objects offered by gameQuery.
-
+## Contents
 * [$.gameQuery.Animation] (#wiki-animation)
 * [playground()] (#wiki-playground)
 * [startGame(function)] (#wiki-startgame)
@@ -107,8 +107,8 @@ $(document).playground("#playground", {height: playgroundHeight, width: playgrou
         .addSprite("sprite1",{animation: animation1})
         .addSprite("sprite2",{animation: animation1});
 ```
-## addTilemap(name, tileDescription, animationList, options) <a name="wiki-addtilemap"></a>
 
+## addTilemap(name, tileDescription, animationList, options) <a name="wiki-addtilemap"></a>
 This function creates a tilemap using the animations from animationList and arranging them according to the tileDescription. animationList can be an array of animation or a multi-animation. tileDescription can be an array of integer where the value of each point is the index of the animation in the animationList (or the multi-animation index) or a function taking as parameter a x and y index and returning the index of the animation for this point. Tiles created by this method are marked by the *"tileType_x"* class where *x* is the animation index (this may be useful for collision). Remark: this doesn't work if the tilemap is transformed (rotation or scaling)
 
 *Options may include:*
