@@ -1,3 +1,24 @@
+You will find here a description of all the functions and objects offered by gameQuery.
+
+* $.gameQuery.Animation
+* playground()
+* startGame(function)
+* registerCallback(function, rate)
+* addSprite(name, options)
+* addGroup(name, options)
+* addTilemap(name, tileDescription, animationList, options)
+* setAnimation(animation, callback)
+* collision(filter)
+* loadCallback(callback)
+* setLoadBar(id, width, callback)
+* addSound(name, url)
+* playSound()
+* stopSound()
+* pauseSound()
+* muteSound(muted)
+* roate(angle)
+* [scale(ratio)] [scale]
+
 ## $.gameQuery.Animation
 gameQuery allows you to declare animations. Animations are made of one image with a succession of frames just like in a css sprite. An animation in itself doesn't exist until it's associated with a sprite.
 These are the attributes an animation can have:
@@ -251,6 +272,7 @@ This function mutes the sound or sounds associated with the current object or mu
 *__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
 This function rotates the selected element(s) clock-wise. The argument is a degree. The usage of this function breaks the collision detection for now !
 
+[scale]
 ##scale(ratio)
 *__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
 This function change the scale of the selected element(s). The passed argument is a ratio: 1.0 = original size, 0.5 = half the original size, 2.0 = twice the original size. The usage of this funciton breaks the collision detection for now !
