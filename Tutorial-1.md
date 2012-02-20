@@ -6,9 +6,10 @@ In the current revision (0.2.6) gameQuery is best suited to make simple 2d sprit
 ##Tools
 This is a series of tools that can come-in handy. I will list free, open-source, software here but some great proprietary software can be found too.
 ###Graphics
-* The Gimp - A great graphic editor. I'm not a fan of the multi windows interface but it's definitively a must have. Even when you use 3d modeling for your sprite it's usefull to give some polish to your rendered work.
-* Blender - An incredible 3D modeler and renderer, you can even use it to make 3d games.
-* Inkscape - If you need some vector art this is a great software.(I didn't use it for the game but for the illustration in this tutorial)
+* [The Gimp] (http://www.gimp.org/) - A great graphic editor. I'm not a fan of the multi windows interface but it's definitively a must have. Even when you use 3d modeling for your sprite it's usefull to give some polish to your rendered work.
+* [Blender] (http://www.blender.org/) - An incredible 3D modeler and renderer, you can even use it to make 3d games.
+* [Inkscape] (http://inkscape.org/) - If you need some vector art this is a great software.(I didn't use it for the game but for the illustration in this tutorial)
+
 ###Development
 * [Firefox] (http://www.mozilla.org/en-US/firefox/fx/) - Well obviously you will need a web-browser at some time! I use Firefox because I think Firebug is such a great tool. Safari, Chrome and Opera all have this kind of tool but I haven't tried them yet.
 * [Firebug] (http://getfirebug.com/) - This tool will change you life, really! :) DOM explorer, CSS, break-points, network stats, what more could you want.
