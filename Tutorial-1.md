@@ -1,0 +1,4 @@
+##Introduction
+In this tutorial I will try to guide you through the making of a simple javascript game from start to finish. I've chosen for this first tutorial a very basic [side scrolling shooter] (http://en.wikipedia.org/wiki/Side-scrolling_shooter#Scrolling_shooters). To focus on the most basic tasks of game development I've made this game to contains only a small sub-set of what you would find in a full-featured game. The final result that you can find bellow is not really that much fun to play but again, the aim is to learn how to use jQuery and gameQuery to make a javascript game, nothing else!
+
+In the current revision (0.2.6) gameQuery is best suited to make simple 2d sprite based games, so that's what we're gonna use it for. The way you make those sprite is entirely up to you. You can, for exemple, draw them by hand, scan them and then refine them in your favourite graphic editor. You can draw them directly on you computer like I did for the first demo.
