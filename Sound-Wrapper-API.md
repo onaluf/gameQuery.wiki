@@ -7,7 +7,11 @@ A sound wrapper is in fact a sound object with a series of conventional function
 ##The SoundManager 2 sound wrapper
 To use this wrapper you will have to add to your page SoundManager 2; that is the javascript library as well as the swf file. You also have to include the javascript files in the correct order:
 ```javascript
-<script type="text/javascript" src="./jquery.js"></script> <script type="text/javascript" src="./soundmanager2.js"></script> <script type="text/javascript" src="./jquery.gamequery.js"></script> <script type="text/javascript" src="./jquery.gamequery.soundwrapper.soundmanager2.js"></script> <script type="text/javascript" src="./your.game.js"></script>
+<script type="text/javascript" src="./jquery.js"></script>
+<script type="text/javascript" src="./soundmanager2.js"></script>
+<script type="text/javascript" src="./jquery.gamequery.js"></script>
+<script type="text/javascript" src="./jquery.gamequery.soundwrapper.soundmanager2.js"></script>
+<script type="text/javascript" src="./your.game.js"></script>
 ```
 
 ##The HTML5 Sound Wrapper
