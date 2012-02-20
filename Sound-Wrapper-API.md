@@ -5,7 +5,7 @@ Three implementations are provided: an HTML 5 one, a SoundManager one and an emp
 A sound wrapper is in fact a sound object with a series of conventional functions. Any object that corresponds to this convention can be used as sound wrapper, you can find the description of those functions in the **$.gameQuery.Sound Object** section bellow.
 
 ##The SoundManager 2 sound wrapper
-To use this wrapper you will have to add to your page SoundManager 2; that is the javascript library as well as the swf file. You also have to include the javascript files in the correct order:
+To use this wrapper you will have to add to your page [SoundManager 2] (http://www.schillmania.com/projects/soundmanager2/); that is the javascript library as well as the swf file. You also have to include the javascript files in the correct order:
 ```javascript
 <script type="text/javascript" src="./jquery.js"></script>
 <script type="text/javascript" src="./soundmanager2.js"></script>
