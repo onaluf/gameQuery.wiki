@@ -1,6 +1,6 @@
 h1. gameQuery Development Wiki
 
-Welcome to the gameQuery wiki! This page is aimed at developers working on gameQuery as well as at people interested in the lastest development of the library. If you just want some info on how to use the latest release of gameQuery you should rather read the "official website":http://gamequery.onaluf.org .
+Welcome to the gameQuery wiki! This page is aimed at developers working on gameQuery as well as at people interested in the lastest development of the library. If you just want some info on how to use the latest release of gameQuery you can check out the [[API Reference]] or read the "official website":http://gamequery.onaluf.org .
 
 h2. Willing to contribute ?
 
