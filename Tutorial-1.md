@@ -25,3 +25,5 @@ The second kind of enemy are a little bit more resistant and moves in a less pre
 The last kind of enemy are some sore of "end level boss". They are bigger and stronger but also far less frequent than the two other kind. They don't move much but fire missiles. When one of these appears no more enemies will appear until you've destroyed it.
 
 This game will have no end, no score and will be totally random. Remember that it's just a tutorial! It should be very easy to add other features if you want to and it will make a good exercise :) .
+
+<iframe width="704" scrolling="no" height="254" frameborder="0" src="http://gamequery.onaluf.org/tutorials/1/iframeFinal.html"></iframe>
