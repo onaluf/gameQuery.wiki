@@ -1,0 +1,25 @@
+
+.h1 No more moving around sprite/group/tilemap with .css()
+
+This is a very important change!!! From now on you CANNOT use .css("left", posx) anymore because there isn't any css set hook anymore. You have to use the .xyz() .xy() .x() .y() .z() function instead. The same goes on for .css("width") and .css("height") that are now replaced by .wh() .w() .h()
+
+*Function description*
+
+* .xyz(x,y,z,relative): TODO
+
+* .xy(x,y,relative): TODO
+
+* .x(value, relative): TODO
+
+* .y(value, relative): TODO
+
+* .z(valu, relative): TODO
+
+* .wh(w,h,relative): TODO
+
+* .w(value, relative): TODO
+
+* .h(value, relative): TODO
+
+
+...
