@@ -6,19 +6,25 @@ This is a very important change!!! From now on you CANNOT use .css("left", posx)
 
 * .xyz(x,y,z,relative): TODO
 
+* .xyz(): 
+
 * .xy(x,y,relative): TODO
 
-* .x(value, relative): TODO
+* .xy(): TODO
 
-* .y(value, relative): TODO
+* .x(value, relative), .y(value, relative), .z(value, relative): TODO
 
-* .z(valu, relative): TODO
+* .x(), .y(), .z(): TODO
 
 * .wh(w,h,relative): TODO
 
-* .w(value, relative): TODO
+* .w(value, relative), .h(value, relative): TODO
 
-* .h(value, relative): TODO
+* .w(), .h(): TODO
+
+
+h2. no more setLoadbar()
+
 
 
 h2. Pause Animation
