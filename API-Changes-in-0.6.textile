@@ -4,33 +4,34 @@ This is a very important change!!! From now on you CANNOT use .css("left", posx)
 
 *Function description*
 
-* .xyz(x,y,z,relative): TODO
+* .xyz(x,y,z,relative), .xy(x,y,relative), .x(value, relative), .y(value, relative), .z(value, relative) : sets the coordinates of the sprite/group/tilemap. If relative is set to true then the arguments are increments to the current position.
 
-* .xyz(): 
+* .xyz(), .xy(): return an object containing the coordinate of the sprite/group/tilemap 
 
-* .xy(x,y,relative): TODO
+* .x(), .y(), .z(): return the value of the coordinate of the sprite/group/tilemap
 
-* .xy(): TODO
+* .wh(w,h,relative), .w(value, relative), .h(value, relative): sets the width and height of the sprite/group/tilemap. If relative is set to true then the arguments are increments to the current dimensions.
 
-* .x(value, relative), .y(value, relative), .z(value, relative): TODO
+* .wh(): return an object containing the dimensions of the sprite/group/tilemap
 
-* .x(), .y(), .z(): TODO
-
-* .wh(w,h,relative): TODO
-
-* .w(value, relative), .h(value, relative): TODO
-
-* .w(), .h(): TODO
+* .w(), .h(): return the value of the dimension of the sprite/group/tilemap
 
 
 h2. no more setLoadbar()
 
-
+.setLoadbar() was deprecated in 0.5 it's now gone for good. you should use .loadCallback() instead. For example:
+<pre><code>
+$.loadCallback(function(percent){
+	$("#loadingBar").width(400*percent);
+});
+</code></pre>
 
 h2. Pause Animation
 
+TODO
 
 h2. Horizontal and vertical flip 
 
+TODO
 
 ...
