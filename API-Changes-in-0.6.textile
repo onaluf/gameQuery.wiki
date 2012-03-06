@@ -28,11 +28,19 @@ $.loadCallback(function(percent){
 
 h2. Pause Animation
 
-TODO
+You can now stop and resume the playing of the animation of a sprite:
+
+* .pauseAnimation(): the animation of this sprite will remain at the given frame.
+
+* .resumeAnimation(): resume the animation of a given sprite (if it has been paused)
 
 h2. Horizontal and vertical flip 
 
-TODO
+The are now function that allows to flip a sprite vertically or horizontally.
+
+* .fliph(value): if value is true or no value is specified the sprite will be flipped horizontally. If value is false the sprite will return to it's normal state.
+
+* .flipv(value): if value is true or no value is specified the sprite will be flipped vertically. If value is false the sprite will return to it's normal state.
 
 h2. Ping-pong animation
 
