@@ -31,6 +31,10 @@ h2. Per-pixel collision
 
 **Description:** 
 
+This could help: detects alpha pixels within images (could be used to analyze png based sprites)
+http://stackoverflow.com/a/8751659
+http://jsfiddle.net/9SEMf/622/
+
 **Wiki page:** 
 
 **User working on this:** 
