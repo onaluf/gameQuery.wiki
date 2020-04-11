@@ -1,23 +1,23 @@
 You will find here a description of all the functions and objects offered by gameQuery.
 ## Contents
-* [$.gameQuery.Animation] (#wiki-animation)
-* [playground()] (#wiki-playground)
-* [startGame(function)] (#wiki-startgame)
-* [registerCallback(function, rate)] (#wiki-registercallback)
-* [addSprite(name, options)] (#wiki-addsprite)
-* [addGroup(name, options)] (#wiki-addgroup)
-* [addTilemap(name, tileDescription, animationList, options)] (#wiki-addtilemap)
-* [setAnimation(animation, callback)] (#wiki-setanimation)
-* [collision(filter)] (#wiki-collision)
-* [loadCallback(callback)] (#wiki-loadcallback)
-* [setLoadBar(id, width, callback)] (#wiki-setloadbar)
-* [addSound(name, url)] (#wiki-addsound)
-* [playSound()] (#wiki-playsound)
-* [stopSound()] (#wiki-stopsound)
-* [pauseSound()] (#wiki-pausesound)
-* [muteSound(muted)] (#wiki-mutesound)
-* [rotate(angle)] (#wiki-rotate)
-* [scale(ratio)] (#wiki-scale)
+* [$.gameQuery.Animation](#wiki-animation)
+* [playground()](#wiki-playground)
+* [startGame(function)](#wiki-startgame)
+* [registerCallback(function, rate)](#wiki-registercallback)
+* [addSprite(name, options)](#wiki-addsprite)
+* [addGroup(name, options)](#wiki-addgroup)
+* [addTilemap(name, tileDescription, animationList, options)](#wiki-addtilemap)
+* [setAnimation(animation, callback)](#wiki-setanimation)
+* [collision(filter)](#wiki-collision)
+* [loadCallback(callback)](#wiki-loadcallback)
+* [setLoadBar(id, width, callback)](#wiki-setloadbar)
+* [addSound(name, url)](#wiki-addsound)
+* [playSound()](#wiki-playsound)
+* [stopSound()](#wiki-stopsound)
+* [pauseSound()](#wiki-pausesound)
+* [muteSound(muted)](#wiki-mutesound)
+* [rotate(angle)](#wiki-rotate)
+* [scale(ratio)](#wiki-scale)
 
 ## $.gameQuery.Animation <a name="wiki-animation"></a>
 gameQuery allows you to declare animations. Animations are made of one image with a succession of frames just like in a css sprite. An animation in itself doesn't exist until it's associated with a sprite.
@@ -152,35 +152,43 @@ $("#spaceship").collision(".missiles").each(function(){
 ```
 ## setLoadBar(id, width, callback) <a name="wiki-setloadbar"></a>
 *__warning__* deprecated in 0.5
+
 This function sets the div to use as a loading bar. This div will see its width increase progressively from 0 to width as the items on the preload list are loaded and each time the callback function will be called with the current progress (in percent) as argument.
 
-##loadCallback(callback) <a name="wiki-loadcallback"></a>
+## loadCallback(callback) <a name="wiki-loadcallback"></a>
 This function a callback to be called with the current loading progress (in percent) as argument.
 
-##addSound(sound, add) <a name="wiki-addsound"></a>
+## addSound(sound, add) <a name="wiki-addsound"></a>
 *__warning__* You need to include a sound wrapper for this function to work
+
 This function adds the sound to the current object. If a sound is already associated with this object it will be replaced unless the add argument is set to true. In this case both sounds will be associated with the object.
 
-##playSound() <a name="wiki-playsound"></a>
+## playSound() <a name="wiki-playsound"></a>
 *__warning__* You need to include a sound wrapper for this function to work
+
 This function plays the sound or sounds associated with the current object.
 
-##stopSound() <a name="wiki-stopsound"></a>
+## stopSound() <a name="wiki-stopsound"></a>
 *__warning__* You need to include a sound wrapper for this function to work
+
 This function stops the sound or sounds associated with the current object.
 
-##pauseSound() <a name="wiki-pausesound"></a>
+## pauseSound() <a name="wiki-pausesound"></a>
 *__warning__* You need to include a sound wrapper for this function to work
+
 This function pauses the sound or sounds associated with the current object.
 
-##muteSound(mute) <a name="wiki-mutesound"></a>
+## muteSound(mute) <a name="wiki-mutesound"></a>
 *__warning__* You need to include a sound wrapper for this function to work
+
 This function mutes the sound or sounds associated with the current object or mute all sounds if no object is selected. If you pass false to the function it unmutes instead of mutes.
 
-##rotate(angle) <a name="wiki-rotate"></a>
+## rotate(angle) <a name="wiki-rotate"></a>
 *__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
+
 This function rotates the selected element(s) clock-wise. The argument is a degree. The usage of this function breaks the collision detection for now !
 
-##scale(ratio) <a name="wiki-scale"></a>
+## scale(ratio) <a name="wiki-scale"></a>
 *__warning__* Supported browser: firefox > 3.5, safari > 3.1, chrome, internet explorer > 5.5
+
 This function change the scale of the selected element(s). The passed argument is a ratio: 1.0 = original size, 0.5 = half the original size, 2.0 = twice the original size. The usage of this funciton breaks the collision detection for now !
